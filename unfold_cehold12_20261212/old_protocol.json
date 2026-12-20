@@ -1,0 +1,122 @@
+{
+  "experiment": "unfold_kltrain216_20261211",
+  "results": "/data_backup/unfold_kltrain216_20261211/results",
+  "cache": "/root/muon_npu_20261102/b_series_20261112/results/stage2/data_cache",
+  "tasks": [
+    "resnet18_cifar10",
+    "resnet18_cifar100",
+    "resnet34_cifar10",
+    "resnet34_cifar100",
+    "vgg11bn_cifar10",
+    "vgg11bn_cifar100"
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "methods": {
+    "fixed0_kl": {
+      "kind": "fixed_kl",
+      "label": "0"
+    },
+    "fixed1_kl": {
+      "kind": "fixed_kl",
+      "label": "1"
+    },
+    "fixed2_kl": {
+      "kind": "fixed_kl",
+      "label": "2"
+    },
+    "fixed3_kl": {
+      "kind": "fixed_kl",
+      "label": "3"
+    },
+    "fixed01_kl": {
+      "kind": "fixed_kl",
+      "label": "0,1"
+    },
+    "fixed02_kl": {
+      "kind": "fixed_kl",
+      "label": "0,2"
+    },
+    "fixed03_kl": {
+      "kind": "fixed_kl",
+      "label": "0,3"
+    },
+    "kl_select": {
+      "kind": "select_kl"
+    },
+    "kl_random": {
+      "kind": "random_kl"
+    },
+    "muon_raw": {
+      "kind": "raw",
+      "label": "0"
+    },
+    "fixed3_raw": {
+      "kind": "raw",
+      "label": "3"
+    },
+    "fixed03_raw": {
+      "kind": "raw",
+      "label": "0,3"
+    }
+  },
+  "split_seed": 20261202,
+  "train_examples": 45000,
+  "validation_examples": 5000,
+  "test_examples": 10000,
+  "batch": 256,
+  "unit": 176,
+  "total": 17600,
+  "prefix": 880,
+  "warm": 1000,
+  "main_peak_lr": 0.0016,
+  "aux_peak_lr": 0.0002,
+  "momentum": 0.95,
+  "refresh": 100,
+  "A0_batches": 2,
+  "reference_batch": 256,
+  "KL_floor": 1e-10,
+  "scan_factors": [
+    0.0,
+    0.0625,
+    0.125,
+    0.25,
+    0.5,
+    1.0,
+    2.0,
+    4.0,
+    8.0
+  ],
+  "match_rtol": 0.05,
+  "match_atol": 1e-12,
+  "max_refinements": 8,
+  "threads": 2,
+  "allocator_fraction": 0.24,
+  "process_budget_MB": 16384,
+  "max_workers_per_card": 2,
+  "max_parallel_workers": 16,
+  "preflight_safety_MB": 8192,
+  "max_active_seconds": 172800,
+  "max_wait_seconds": 604800,
+  "minimum_free_disk_GiB": 80,
+  "default_cards": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "save_epochs": [
+    50,
+    100
+  ],
+  "validation_every_epochs": 10,
+  "partial_pack_every": 12,
+  "shared_cards_authorized": true
+}

@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "real_resnet18": true,
+  "main_spatial_convolutions": 17,
+  "source_restored_exactly": true,
+  "four_methods": true,
+  "all7_scored": true,
+  "synthetic_only": true,
+  "formal_training_updates": 0
+}

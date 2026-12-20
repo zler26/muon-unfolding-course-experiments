@@ -1,0 +1,29 @@
+{
+  "experiment": "unfold_kltrain216_20261211",
+  "files": {
+    "augmentation.py": "daa19cf2d26b6e1df23eb681c58404949172ebc835dccf45ae32ca31413e31f8",
+    "bnfix_resources.py": "9b8a3d9f598a008b9da1ef76f0b351627c42e6e5d811b80aa0a243c66efc6a96",
+    "card_selection.py": "ab536b95dd58427b50786df8283b7758b479dc6a2afbe6d6248e98be38816fcc",
+    "config.json": "a0a885a097f4fe61932b5074ab6c9bf7f5211696ec74d1d6f2a5702f08d3e4da",
+    "core.py": "86881e3c2f1760b1e6089ae7b835218df38cd2fff69baf9d7e411a2bcb4a2bf5",
+    "CPU_MODEL_SMOKES.json": "85805f05b8fc02e0954e9bd5676849a32b52ad3e01f2514df35928a541f2c489",
+    "CPU_PREFLIGHT_COVERAGE.json": "870f7374b35f0e3465e9d2a931676c34e99f81a41b171e756cfdac83dbe9a2d2",
+    "engine.py": "1fff95e71d546b91925f6c93ce8367a908157f0956036ce3b82550ae38401679",
+    "local_tests.log": "08a12acc117e7eb9b4e1006c97f49c362cad51a5489c92a9130178b8d7bfe634",
+    "LOCAL_VALIDATION.json": "2f813edac54d05f758583a6c743f8927a3027cafe53c692d3f08c11c938ddc6f",
+    "MODEL_MANIFEST.json": "f46d03c41ae677c379d09f892f60d705a325149268f263be7db61a74bd54a7b6",
+    "multi_models.py": "bf84e47f09056f85bfbec7c0fd83b79382a6fd5a307aebecaa02de76c6401c10",
+    "numerical.py": "3d22a2df133098d4c41292d864100cb7264563ded5c7ea2042adb449bee383fa",
+    "policy.py": "1bd92bb160a16fe1f8fd8f59d8319403e63be5a9930471471aca5772b81d4889",
+    "README.txt": "d5a56c876992281a061638755abb7a9e31315bcb491ecee33a37bfaf28f2ca42",
+    "resnet_data.py": "ff906d974454ec48628e2337e0e642903fe906b9ffcfa4c0bf60bd60a56e6ee5",
+    "run.py": "2beb84874f4761ef7c2018941a9656bead25619f64bcaf138bccc49347699446",
+    "SOURCE_ORIGIN.json": "5db480879de6c396d6e4582d530d3818e02eab2ccf5b593d2e5faf2232847205",
+    "stable_geometry.py": "09d43808c0bcd1dec8af99917716a2d34b68129ce103d6683397057fe76d498f",
+    "state.py": "a6f319b9943b1ab015f17331d740be2e593f8dc89d77f851ff05ef11264d58ff",
+    "summary.py": "a9fb278842a9e1087eace95a48291bdb544e5afac174bb3e52f19c34b1fc0370",
+    "test_controller.py": "7b4868bb432a621c1298eaf7ec9aa444ee0a22626e2f8e7a526686fad43bbd69",
+    "test_training.py": "f9e931ed1a81eda63e7bed1207a152554287f34ebf64f03ec7515cba4ec8623f",
+    "util.py": "4499f5ae535f8c95678d45d0927c84e72c6eb7e79a3fb61041946ac23f555f0b"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "all7": true,
+  "main_spatial_convolutions": 17,
+  "restored": true,
+  "repeat0_CE_difference": 0.0,
+  "synthetic_only": true,
+  "formal_training_updates": 0
+}

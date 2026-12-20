@@ -1,0 +1,30 @@
+{
+  "experiment": "unfold_horizon21_20261212",
+  "files": {
+    "augmentation.py": "daa19cf2d26b6e1df23eb681c58404949172ebc835dccf45ae32ca31413e31f8",
+    "card_selection.py": "ab536b95dd58427b50786df8283b7758b479dc6a2afbe6d6248e98be38816fcc",
+    "core.py": "86881e3c2f1760b1e6089ae7b835218df38cd2fff69baf9d7e411a2bcb4a2bf5",
+    "CPU_RESNET_SMOKE.json": "3073fbdcbf2c439faddfb2aeb4439b293e4b450dae1bfc4e46586bebbe867cd0",
+    "cpu_resnet_smoke.py": "b1cc66e717eb9812a6f7aee532b5071bba7b8dc5a6a492e4c7c4c777ca38c540",
+    "engine.py": "1fff95e71d546b91925f6c93ce8367a908157f0956036ce3b82550ae38401679",
+    "inputs.json": "bde3e00ebf1204fa7b4eb811b4e94abc93f5c1d19cdaa1420960cdf6a3211836",
+    "LOCAL_VALIDATION.json": "c08b52981b065f76908e28fde3442122acca23f905ecc27d9c30668d57d1ad19",
+    "MODEL_MANIFEST.json": "f46d03c41ae677c379d09f892f60d705a325149268f263be7db61a74bd54a7b6",
+    "multi_models.py": "bf84e47f09056f85bfbec7c0fd83b79382a6fd5a307aebecaa02de76c6401c10",
+    "numerical.py": "3d22a2df133098d4c41292d864100cb7264563ded5c7ea2042adb449bee383fa",
+    "old_manifest.json": "2c348e9bf62659ade30498a4066c72d2f674b84dea97dbc8a51ac296b6c8a0aa",
+    "old_protocol.json": "a0a885a097f4fe61932b5074ab6c9bf7f5211696ec74d1d6f2a5702f08d3e4da",
+    "policy.py": "1bd92bb160a16fe1f8fd8f59d8319403e63be5a9930471471aca5772b81d4889",
+    "probe.py": "54f2f86d4058c5f03f47c68cf01c9eecbd0d033eae61887ccbe69ecdbe7531c9",
+    "README.txt": "5be6e53cc285304e7615bd941ad4fcdcc480b126a8530624f087920c422a269a",
+    "resnet_data.py": "ff906d974454ec48628e2337e0e642903fe906b9ffcfa4c0bf60bd60a56e6ee5",
+    "run.py": "b93eeb02b09b9defe2de5a2085ecd29c2174d21e660bda55d0ae668d7c26a5cb",
+    "splits/cifar10.json": "062ae6dac909b621a80a1d7a506a6b0127fb23b5924d80ef43aa20e57e6b66cf",
+    "splits/cifar100.json": "ca2bcc95eea88e8a782e88ed1986dc4d49d4b82e19b646c4c797fdee38898e4b",
+    "stable_geometry.py": "09d43808c0bcd1dec8af99917716a2d34b68129ce103d6683397057fe76d498f",
+    "state.py": "a6f319b9943b1ab015f17331d740be2e593f8dc89d77f851ff05ef11264d58ff",
+    "test_controller.py": "1454a108da6ff1362dbb4ee30a353d64b12a50399ed2840503b37f4449a36d9f",
+    "test_probe.py": "b73fcb8cfe98620b0e9c335fdaef4a1f17087a516b70579248a31041a4e97e54",
+    "util.py": "4499f5ae535f8c95678d45d0927c84e72c6eb7e79a3fb61041946ac23f555f0b"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "status": "CPU_passed_NPU_not_run_locally",
+  "unit_tests": 11,
+  "real_resnet18": {
+    "status": "passed",
+    "real_resnet18": true,
+    "main_spatial_convolutions": 17,
+    "source_restored_exactly": true,
+    "four_methods": true,
+    "all7_scored": true,
+    "synthetic_only": true,
+    "formal_training_updates": 0
+  },
+  "tests": [
+    "raw Muon identity to original training",
+    "continuous held selection and negative-score acceptance",
+    "fixed controls no selector",
+    "actual scores/argmax/reference isolation",
+    "preflight restore",
+    "paired train data and saved15epoch-style checkpoint with noTEST",
+    "shared memory limit and global preflight barrier"
+  ],
+  "NPU": "Real pinned snapshot preflight automatically required before training"
+}

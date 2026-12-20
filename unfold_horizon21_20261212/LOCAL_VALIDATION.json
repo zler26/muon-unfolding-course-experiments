@@ -1,0 +1,21 @@
+{
+  "status": "CPU_validation_passed_NPU_not_run_locally",
+  "tests": 4,
+  "tests_passed": [
+    "20step all7+repeat CPU branch replay and restoration",
+    "independent direct Muon20step matches shared-first path",
+    "tie/rank edge cases",
+    "shared capacity and incomplete inventory"
+  ],
+  "real_resnet18": {
+    "status": "passed",
+    "all7": true,
+    "main_spatial_convolutions": 17,
+    "restored": true,
+    "repeat0_CE_difference": 0.0,
+    "synthetic_only": true,
+    "formal_training_updates": 0
+  },
+  "NPU_validation": "Automatic real pinned snapshot preflight before diagnostics",
+  "formal_training_updates": 0
+}

@@ -1,0 +1,1112 @@
+{
+  "resnet18_cifar10": {
+    "total_parameters": 11173962,
+    "main_parameters": 10987200,
+    "spatial_convolutions": 17,
+    "all_convolutions": 20,
+    "one_by_one_convolutions": 3,
+    "linear_layers": 1,
+    "routes": [
+      {
+        "name": "conv1.weight",
+        "shape": [
+          64,
+          3,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer1.0.conv1.weight",
+        "shape": [
+          64,
+          64,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer1.0.conv2.weight",
+        "shape": [
+          64,
+          64,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer1.1.conv1.weight",
+        "shape": [
+          64,
+          64,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer1.1.conv2.weight",
+        "shape": [
+          64,
+          64,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer2.0.conv1.weight",
+        "shape": [
+          128,
+          64,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer2.0.conv2.weight",
+        "shape": [
+          128,
+          128,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer2.1.conv1.weight",
+        "shape": [
+          128,
+          128,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer2.1.conv2.weight",
+        "shape": [
+          128,
+          128,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer3.0.conv1.weight",
+        "shape": [
+          256,
+          128,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer3.0.conv2.weight",
+        "shape": [
+          256,
+          256,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer3.1.conv1.weight",
+        "shape": [
+          256,
+          256,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer3.1.conv2.weight",
+        "shape": [
+          256,
+          256,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer4.0.conv1.weight",
+        "shape": [
+          512,
+          256,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer4.0.conv2.weight",
+        "shape": [
+          512,
+          512,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer4.1.conv1.weight",
+        "shape": [
+          512,
+          512,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer4.1.conv2.weight",
+        "shape": [
+          512,
+          512,
+          3,
+          3
+        ]
+      }
+    ],
+    "parameter_shapes_sha256": "95bde5452670265677e9953c1164f621cb40ef3f0d7a4155c0f1fa0c043b2691"
+  },
+  "resnet18_cifar100": {
+    "total_parameters": 11220132,
+    "main_parameters": 10987200,
+    "spatial_convolutions": 17,
+    "all_convolutions": 20,
+    "one_by_one_convolutions": 3,
+    "linear_layers": 1,
+    "routes": [
+      {
+        "name": "conv1.weight",
+        "shape": [
+          64,
+          3,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer1.0.conv1.weight",
+        "shape": [
+          64,
+          64,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer1.0.conv2.weight",
+        "shape": [
+          64,
+          64,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer1.1.conv1.weight",
+        "shape": [
+          64,
+          64,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer1.1.conv2.weight",
+        "shape": [
+          64,
+          64,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer2.0.conv1.weight",
+        "shape": [
+          128,
+          64,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer2.0.conv2.weight",
+        "shape": [
+          128,
+          128,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer2.1.conv1.weight",
+        "shape": [
+          128,
+          128,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer2.1.conv2.weight",
+        "shape": [
+          128,
+          128,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer3.0.conv1.weight",
+        "shape": [
+          256,
+          128,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer3.0.conv2.weight",
+        "shape": [
+          256,
+          256,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer3.1.conv1.weight",
+        "shape": [
+          256,
+          256,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer3.1.conv2.weight",
+        "shape": [
+          256,
+          256,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer4.0.conv1.weight",
+        "shape": [
+          512,
+          256,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer4.0.conv2.weight",
+        "shape": [
+          512,
+          512,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer4.1.conv1.weight",
+        "shape": [
+          512,
+          512,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer4.1.conv2.weight",
+        "shape": [
+          512,
+          512,
+          3,
+          3
+        ]
+      }
+    ],
+    "parameter_shapes_sha256": "74a20909408005e70ed87b240095dedb9a5614348d7a43ae993e8713177d37a1"
+  },
+  "resnet34_cifar10": {
+    "total_parameters": 21282122,
+    "main_parameters": 21087936,
+    "spatial_convolutions": 33,
+    "all_convolutions": 36,
+    "one_by_one_convolutions": 3,
+    "linear_layers": 1,
+    "routes": [
+      {
+        "name": "conv1.weight",
+        "shape": [
+          64,
+          3,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer1.0.conv1.weight",
+        "shape": [
+          64,
+          64,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer1.0.conv2.weight",
+        "shape": [
+          64,
+          64,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer1.1.conv1.weight",
+        "shape": [
+          64,
+          64,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer1.1.conv2.weight",
+        "shape": [
+          64,
+          64,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer1.2.conv1.weight",
+        "shape": [
+          64,
+          64,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer1.2.conv2.weight",
+        "shape": [
+          64,
+          64,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer2.0.conv1.weight",
+        "shape": [
+          128,
+          64,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer2.0.conv2.weight",
+        "shape": [
+          128,
+          128,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer2.1.conv1.weight",
+        "shape": [
+          128,
+          128,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer2.1.conv2.weight",
+        "shape": [
+          128,
+          128,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer2.2.conv1.weight",
+        "shape": [
+          128,
+          128,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer2.2.conv2.weight",
+        "shape": [
+          128,
+          128,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer2.3.conv1.weight",
+        "shape": [
+          128,
+          128,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer2.3.conv2.weight",
+        "shape": [
+          128,
+          128,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer3.0.conv1.weight",
+        "shape": [
+          256,
+          128,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer3.0.conv2.weight",
+        "shape": [
+          256,
+          256,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer3.1.conv1.weight",
+        "shape": [
+          256,
+          256,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer3.1.conv2.weight",
+        "shape": [
+          256,
+          256,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer3.2.conv1.weight",
+        "shape": [
+          256,
+          256,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer3.2.conv2.weight",
+        "shape": [
+          256,
+          256,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer3.3.conv1.weight",
+        "shape": [
+          256,
+          256,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer3.3.conv2.weight",
+        "shape": [
+          256,
+          256,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer3.4.conv1.weight",
+        "shape": [
+          256,
+          256,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer3.4.conv2.weight",
+        "shape": [
+          256,
+          256,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer3.5.conv1.weight",
+        "shape": [
+          256,
+          256,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer3.5.conv2.weight",
+        "shape": [
+          256,
+          256,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer4.0.conv1.weight",
+        "shape": [
+          512,
+          256,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer4.0.conv2.weight",
+        "shape": [
+          512,
+          512,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer4.1.conv1.weight",
+        "shape": [
+          512,
+          512,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer4.1.conv2.weight",
+        "shape": [
+          512,
+          512,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer4.2.conv1.weight",
+        "shape": [
+          512,
+          512,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer4.2.conv2.weight",
+        "shape": [
+          512,
+          512,
+          3,
+          3
+        ]
+      }
+    ],
+    "parameter_shapes_sha256": "7ae6993c6f7cf31e014f112a4a2480a48d873f53bd6d7bf835e24d2eaa4540cb"
+  },
+  "resnet34_cifar100": {
+    "total_parameters": 21328292,
+    "main_parameters": 21087936,
+    "spatial_convolutions": 33,
+    "all_convolutions": 36,
+    "one_by_one_convolutions": 3,
+    "linear_layers": 1,
+    "routes": [
+      {
+        "name": "conv1.weight",
+        "shape": [
+          64,
+          3,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer1.0.conv1.weight",
+        "shape": [
+          64,
+          64,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer1.0.conv2.weight",
+        "shape": [
+          64,
+          64,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer1.1.conv1.weight",
+        "shape": [
+          64,
+          64,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer1.1.conv2.weight",
+        "shape": [
+          64,
+          64,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer1.2.conv1.weight",
+        "shape": [
+          64,
+          64,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer1.2.conv2.weight",
+        "shape": [
+          64,
+          64,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer2.0.conv1.weight",
+        "shape": [
+          128,
+          64,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer2.0.conv2.weight",
+        "shape": [
+          128,
+          128,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer2.1.conv1.weight",
+        "shape": [
+          128,
+          128,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer2.1.conv2.weight",
+        "shape": [
+          128,
+          128,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer2.2.conv1.weight",
+        "shape": [
+          128,
+          128,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer2.2.conv2.weight",
+        "shape": [
+          128,
+          128,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer2.3.conv1.weight",
+        "shape": [
+          128,
+          128,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer2.3.conv2.weight",
+        "shape": [
+          128,
+          128,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer3.0.conv1.weight",
+        "shape": [
+          256,
+          128,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer3.0.conv2.weight",
+        "shape": [
+          256,
+          256,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer3.1.conv1.weight",
+        "shape": [
+          256,
+          256,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer3.1.conv2.weight",
+        "shape": [
+          256,
+          256,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer3.2.conv1.weight",
+        "shape": [
+          256,
+          256,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer3.2.conv2.weight",
+        "shape": [
+          256,
+          256,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer3.3.conv1.weight",
+        "shape": [
+          256,
+          256,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer3.3.conv2.weight",
+        "shape": [
+          256,
+          256,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer3.4.conv1.weight",
+        "shape": [
+          256,
+          256,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer3.4.conv2.weight",
+        "shape": [
+          256,
+          256,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer3.5.conv1.weight",
+        "shape": [
+          256,
+          256,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer3.5.conv2.weight",
+        "shape": [
+          256,
+          256,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer4.0.conv1.weight",
+        "shape": [
+          512,
+          256,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer4.0.conv2.weight",
+        "shape": [
+          512,
+          512,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer4.1.conv1.weight",
+        "shape": [
+          512,
+          512,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer4.1.conv2.weight",
+        "shape": [
+          512,
+          512,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer4.2.conv1.weight",
+        "shape": [
+          512,
+          512,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "layer4.2.conv2.weight",
+        "shape": [
+          512,
+          512,
+          3,
+          3
+        ]
+      }
+    ],
+    "parameter_shapes_sha256": "7c43a1a87d08607c43401e5f11a01344bdfd1e4f4caf71f6243701002c3a69e8"
+  },
+  "vgg11bn_cifar10": {
+    "total_parameters": 9756426,
+    "main_parameters": 9217728,
+    "spatial_convolutions": 8,
+    "all_convolutions": 8,
+    "one_by_one_convolutions": 0,
+    "linear_layers": 3,
+    "routes": [
+      {
+        "name": "features.0.weight",
+        "shape": [
+          64,
+          3,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "features.4.weight",
+        "shape": [
+          128,
+          64,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "features.8.weight",
+        "shape": [
+          256,
+          128,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "features.11.weight",
+        "shape": [
+          256,
+          256,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "features.15.weight",
+        "shape": [
+          512,
+          256,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "features.18.weight",
+        "shape": [
+          512,
+          512,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "features.22.weight",
+        "shape": [
+          512,
+          512,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "features.25.weight",
+        "shape": [
+          512,
+          512,
+          3,
+          3
+        ]
+      }
+    ],
+    "parameter_shapes_sha256": "3b268f4af9f98989b98ec201c3f103aba31725662d8d13359e008ee1dc5f7b8b"
+  },
+  "vgg11bn_cifar100": {
+    "total_parameters": 9802596,
+    "main_parameters": 9217728,
+    "spatial_convolutions": 8,
+    "all_convolutions": 8,
+    "one_by_one_convolutions": 0,
+    "linear_layers": 3,
+    "routes": [
+      {
+        "name": "features.0.weight",
+        "shape": [
+          64,
+          3,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "features.4.weight",
+        "shape": [
+          128,
+          64,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "features.8.weight",
+        "shape": [
+          256,
+          128,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "features.11.weight",
+        "shape": [
+          256,
+          256,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "features.15.weight",
+        "shape": [
+          512,
+          256,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "features.18.weight",
+        "shape": [
+          512,
+          512,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "features.22.weight",
+        "shape": [
+          512,
+          512,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "features.25.weight",
+        "shape": [
+          512,
+          512,
+          3,
+          3
+        ]
+      }
+    ],
+    "parameter_shapes_sha256": "1954271fe138d26b747ea642aca09431cd75a77ee7dfe2bb6904bd046b733524"
+  }
+}

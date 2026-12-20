@@ -1,0 +1,48 @@
+{
+  "methods": [
+    "muon_raw",
+    "fixed02",
+    "fixed03",
+    "select_ce"
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "tasks": [
+    "resnet18_cifar100"
+  ],
+  "cache": "/root/muon_npu_20261102/b_series_20261112/results/stage2/data_cache",
+  "start_update": 880,
+  "end_update": 2640,
+  "refresh": 20,
+  "phase": "short",
+  "default_cards": [
+    2,
+    3,
+    6,
+    7
+  ],
+  "max_workers_per_card": 1,
+  "max_parallel_workers": 4,
+  "process_budget_MB": 8192,
+  "allocator_fraction": 0.125,
+  "safety_MB": 4096,
+  "max_controller_seconds": 345600,
+  "max_worker_seconds": 172800,
+  "minimum_disk_GiB": 4,
+  "validation_every_epochs": 1,
+  "save_epochs": [
+    15
+  ],
+  "final_test": false,
+  "partial_pack_every": 3,
+  "sharing_authorized": true,
+  "no_idle_card_wait": true,
+  "experiment": "unfold_cehold12_20261212",
+  "results": "/data_backup/unfold_cehold12_20261212/results",
+  "step_multiplier": 1.0,
+  "zero_rule": "none_choose_max_even_if_all_negative",
+  "selector_A_batch": 256
+}

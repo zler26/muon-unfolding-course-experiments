@@ -1,0 +1,56 @@
+{
+  "old_manifest_sha256": "2c348e9bf62659ade30498a4066c72d2f674b84dea97dbc8a51ac296b6c8a0aa",
+  "source_files": {
+    "core.py": "86881e3c2f1760b1e6089ae7b835218df38cd2fff69baf9d7e411a2bcb4a2bf5",
+    "stable_geometry.py": "09d43808c0bcd1dec8af99917716a2d34b68129ce103d6683397057fe76d498f",
+    "state.py": "a6f319b9943b1ab015f17331d740be2e593f8dc89d77f851ff05ef11264d58ff",
+    "policy.py": "1bd92bb160a16fe1f8fd8f59d8319403e63be5a9930471471aca5772b81d4889",
+    "engine.py": "1fff95e71d546b91925f6c93ce8367a908157f0956036ce3b82550ae38401679",
+    "numerical.py": "3d22a2df133098d4c41292d864100cb7264563ded5c7ea2042adb449bee383fa",
+    "multi_models.py": "bf84e47f09056f85bfbec7c0fd83b79382a6fd5a307aebecaa02de76c6401c10",
+    "resnet_data.py": "ff906d974454ec48628e2337e0e642903fe906b9ffcfa4c0bf60bd60a56e6ee5",
+    "augmentation.py": "daa19cf2d26b6e1df23eb681c58404949172ebc835dccf45ae32ca31413e31f8",
+    "card_selection.py": "ab536b95dd58427b50786df8283b7758b479dc6a2afbe6d6248e98be38816fcc",
+    "bnfix_resources.py": "9b8a3d9f598a008b9da1ef76f0b351627c42e6e5d811b80aa0a243c66efc6a96",
+    "util.py": "4499f5ae535f8c95678d45d0927c84e72c6eb7e79a3fb61041946ac23f555f0b",
+    "MODEL_MANIFEST.json": "f46d03c41ae677c379d09f892f60d705a325149268f263be7db61a74bd54a7b6"
+  },
+  "input_provenance": {
+    "cifar10": {
+      "cache_sha256": "7ede8a5f4ae85895b64f44867013d94269e827908871661a84eb0567c15cf6ca",
+      "split_sha256": "062ae6dac909b621a80a1d7a506a6b0127fb23b5924d80ef43aa20e57e6b66cf",
+      "cache_path": "/root/muon_npu_20261102/b_series_20261112/results/stage2/data_cache/resnet18_cifar10.pt"
+    },
+    "cifar100": {
+      "cache_sha256": "1a53d877412ad619e15a22b857230afa7fc3f3ac5b39d33f47c40c34c856369f",
+      "split_sha256": "ca2bcc95eea88e8a782e88ed1986dc4d49d4b82e19b646c4c797fdee38898e4b",
+      "cache_path": "/root/muon_npu_20261102/b_series_20261112/results/stage2/data_cache/resnet18_cifar100.pt"
+    }
+  },
+  "prefixes": [
+    {
+      "path": "/data_backup/unfold_kltrain216_20261211/results/prefixes/resnet18_cifar100__seed42/checkpoint.pt",
+      "sha256": "f8784f30ba677bf799b07f8a10d14609a3658c1a96f2db2dc0025a30d6b659b9",
+      "state_sha256": "a987362c040a8fe6c29d6006d8e439494f635309e1fb3a43b58e7561e6213b10",
+      "updates": 880,
+      "task": "resnet18_cifar100",
+      "seed": 42
+    },
+    {
+      "path": "/data_backup/unfold_kltrain216_20261211/results/prefixes/resnet18_cifar100__seed43/checkpoint.pt",
+      "sha256": "577336c69dcdba4b3a4271730dfe31bc24533e913d24787f9b2c14178164b247",
+      "state_sha256": "3291190b997e04d5226e07fbc1bfbeb362f2729c63df40018d2cfd39511b219c",
+      "updates": 880,
+      "task": "resnet18_cifar100",
+      "seed": 43
+    },
+    {
+      "path": "/data_backup/unfold_kltrain216_20261211/results/prefixes/resnet18_cifar100__seed44/checkpoint.pt",
+      "sha256": "9a378ab939fa0480b436eb6d3a76be999b39d7d516d61afc20d257289410f9d1",
+      "state_sha256": "d5d03e04199e8e16bf14debc2bd9f562e7fcc2728d44d680e4714622887d9946",
+      "updates": 880,
+      "task": "resnet18_cifar100",
+      "seed": 44
+    }
+  ]
+}

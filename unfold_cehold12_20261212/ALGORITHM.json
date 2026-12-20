@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "methods": [
+    "muon_raw",
+    "fixed02",
+    "fixed03",
+    "select_ce"
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "start": 880,
+  "end": 2640,
+  "reference_A_train": 256,
+  "selection": "actual finite TRAIN CE gain",
+  "refresh": 20,
+  "anchor": 881,
+  "multiplier": 1,
+  "KL_constraint": false,
+  "zero_step": false,
+  "all_negative": "choose maximum",
+  "keep_selected_unfolding_between_refreshes": true,
+  "final_TEST": false,
+  "code_sha256": {
+    "augmentation.py": "daa19cf2d26b6e1df23eb681c58404949172ebc835dccf45ae32ca31413e31f8",
+    "bnfix_resources.py": "9b8a3d9f598a008b9da1ef76f0b351627c42e6e5d811b80aa0a243c66efc6a96",
+    "card_selection.py": "ab536b95dd58427b50786df8283b7758b479dc6a2afbe6d6248e98be38816fcc",
+    "ce_selector.py": "042a5da7b934240d3420ee89288ad8fb33e59a84c10ff3fcc9ad0f2a8dc6d6c0",
+    "core.py": "86881e3c2f1760b1e6089ae7b835218df38cd2fff69baf9d7e411a2bcb4a2bf5",
+    "engine.py": "1fff95e71d546b91925f6c93ce8367a908157f0956036ce3b82550ae38401679",
+    "multi_models.py": "bf84e47f09056f85bfbec7c0fd83b79382a6fd5a307aebecaa02de76c6401c10",
+    "numerical.py": "3d22a2df133098d4c41292d864100cb7264563ded5c7ea2042adb449bee383fa",
+    "policy.py": "1bd92bb160a16fe1f8fd8f59d8319403e63be5a9930471471aca5772b81d4889",
+    "resnet_data.py": "ff906d974454ec48628e2337e0e642903fe906b9ffcfa4c0bf60bd60a56e6ee5",
+    "run.py": "028c5222b8b8a15aceef958daafdf2e3a7591829d471f587fbb3de2c2fd59e11",
+    "runtime.py": "1dc8c8ab2e99ea04995444933cf11388c152a0505fdc1e2db3c156fb7b58ed2d",
+    "stable_geometry.py": "09d43808c0bcd1dec8af99917716a2d34b68129ce103d6683397057fe76d498f",
+    "state.py": "a6f319b9943b1ab015f17331d740be2e593f8dc89d77f851ff05ef11264d58ff",
+    "summary.py": "ac78a824f0a89436edd0ec7d3ec8b399c6a2672be653935b07840a724a2ec31a",
+    "trainer.py": "003d245fb0a07f9ba616c2a01ed2b2291dc8544ede5b367576b117574ff1a3c9",
+    "util.py": "4499f5ae535f8c95678d45d0927c84e72c6eb7e79a3fb61041946ac23f555f0b"
+  }
+}
